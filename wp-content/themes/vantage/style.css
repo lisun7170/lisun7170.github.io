@@ -2630,17 +2630,17 @@ html[xmlns] .slides {
   width: 14px;
 }
 .flex-vantage-control-paging li a {
-  background: url(/wp-content/themes/vantage/images/sprites/slide-indicator-inactive.png);
+  background: url(https://familysun.net/wp-content/themes/vantage/images/sprites/slide-indicator-inactive.png);
   cursor: pointer;
   display: block;
   height: 14px;
   width: 14px;
 }
 .flex-vantage-control-paging li a.flex-vantage-active {
-  background: url(/wp-content/themes/vantage/images/sprites/slide-indicator-active.png);
+  background: url(https://familysun.net/wp-content/themes/vantage/images/sprites/slide-indicator-active.png);
 }
 .flex-vantage-control-paging li a:hover {
-  background: url(/wp-content/themes/vantage/images/sprites/slide-indicator-inactive.png);
+  background: url(https://familysun.net/wp-content/themes/vantage/images/sprites/slide-indicator-inactive.png);
 }
 .flex-vantage-direction-nav {
   list-style: none;
@@ -2662,11 +2662,11 @@ html[xmlns] .slides {
   z-index: 200;
 }
 .flex-vantage-direction-nav li a.flex-vantage-prev {
-  background: url(/wp-content/themes/vantage/images/sprites/gallery-prev.png);
+  background: url(https://familysun.net/wp-content/themes/vantage/images/sprites/gallery-prev.png);
   left: 0;
 }
 .flex-vantage-direction-nav li a.flex-vantage-next {
-  background: url(/wp-content/themes/vantage/images/sprites/gallery-next.png);
+  background: url(https://familysun.net/wp-content/themes/vantage/images/sprites/gallery-next.png);
   right: 0;
 }
 @media screen and (-webkit-min-device-pixel-ratio: 2) {
@@ -2674,11 +2674,11 @@ html[xmlns] .slides {
     background-size: 32px 85px;
   }
   .flex-vantage-direction-nav li a.flex-vantage-prev {
-    background-image: url(/wp-content/themes/vantage/images/retina/gallery-prev.png);
+    background-image: url(https://familysun.net/wp-content/themes/vantage/images/retina/gallery-prev.png);
     background-size: cover;
   }
   .flex-vantage-direction-nav li a.flex-vantage-next {
-    background-image: url(/wp-content/themes/vantage/images/retina/gallery-next.png);
+    background-image: url(https://familysun.net/wp-content/themes/vantage/images/retina/gallery-next.png);
     background-size: cover;
   }
 }
@@ -3101,11 +3101,11 @@ html[xmlns] .slides {
   width: 5px;
   height: 8px;
   margin-left: 3px;
-  background: url(/wp-content/themes/vantage/images/sprites/more-icon.png) no-repeat;
+  background: url(https://familysun.net/wp-content/themes/vantage/images/sprites/more-icon.png) no-repeat;
 }
 @media screen and (-webkit-min-device-pixel-ratio: 2) {
   .widget_circleicon-widget .circle-icon-box a.more-button i {
-    background: url(/wp-content/themes/vantage/images/retina/more-icon.png);
+    background: url(https://familysun.net/wp-content/themes/vantage/images/retina/more-icon.png);
     background-size: 5px 8px;
   }
 }
@@ -3546,7 +3546,7 @@ html[xmlns] .slides {
   width: 242px;
   height: 162px;
   float: left;
-  background: url(/wp-content/themes/vantage/images/carousel-loader.gif) #f6f6f6 center center no-repeat;
+  background: url(https://familysun.net/wp-content/themes/vantage/images/carousel-loader.gif) #f6f6f6 center center no-repeat;
   margin: 0;
 }
 .vantage-grid-loop {
@@ -3645,11 +3645,11 @@ html[xmlns] .slides {
   width: 5px;
   height: 8px;
   margin-left: 3px;
-  background: url(/wp-content/themes/vantage/images/sprites/more-icon.png) no-repeat;
+  background: url(https://familysun.net/wp-content/themes/vantage/images/sprites/more-icon.png) no-repeat;
 }
 @media screen and (-webkit-min-device-pixel-ratio: 2) {
   .vantage-grid-loop article a.more-button i {
-    background: url(/wp-content/themes/vantage/images/retina/more-icon.png);
+    background: url(https://familysun.net/wp-content/themes/vantage/images/retina/more-icon.png);
     background-size: 5px 8px;
   }
 }
@@ -3781,8 +3781,8 @@ html[xmlns] .slides {
 }
 @font-face {
   font-family: 'vantage-icons';
-  src: url('/wp-content/themes/vantage/icons/vantage-icons.eot');
-  src: url('/wp-content/themes/vantage/icons/vantage-icons.eot#iefix') format('embedded-opentype'), url('/wp-content/themes/vantage/icons/vantage-icons.woff') format('woff'), url('/wp-content/themes/vantage/icons/vantage-icons.ttf') format('truetype'), url('/wp-content/themes/vantage/icons/vantage-icons.svg') format('svg');
+  src: url('https://familysun.net/wp-content/themes/vantage/icons/vantage-icons.eot');
+  src: url('https://familysun.net/wp-content/themes/vantage/icons/vantage-icons.eot#iefix') format('embedded-opentype'), url('https://familysun.net/wp-content/themes/vantage/icons/vantage-icons.woff') format('woff'), url('https://familysun.net/wp-content/themes/vantage/icons/vantage-icons.ttf') format('truetype'), url('https://familysun.net/wp-content/themes/vantage/icons/vantage-icons.svg') format('svg');
   font-weight: normal;
   font-style: normal;
 }
